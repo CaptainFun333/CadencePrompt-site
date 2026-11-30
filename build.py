@@ -179,7 +179,7 @@ PILLARS = [
              "Pick the marker's shape, side, color, and size, along with exactly where the reading line sits on the prompter. Save it once as your default.",
              'The Marker and margins sheet showing the marker shape tiles, the swatches and the reading-line setting.', 'live'),
             ('Margins and alignment', 'Text placed right where the presenter wants it.',
-             'Start with Tight, Normal, or Wide margins, or dial in your own exact left and right numbers. Align the script left, centered, or right.',
+             'Start with Normal margins, or dial in your own exact left and right numbers and click Set Custom. Pick the line spacing, and align the script left, centered, or right.',
              'The margins settings in the Prompter tab, and the Text tab showing alignment.', 'live'),
             ('Snap to stanza', 'Verses and lyrics that move a stanza at a time.',
              "Choose which lines snap: turn on Snap for a speaker style (like \"Choir\"), select specific lines and press Snap, or apply it to the whole script. The prompter glides one stanza to the top of the display while the next waits below it. Any stanza taller than the screen gets page stops of its own, and Find page breaks suggests the cleanest places to split the lines. Every stop appears as a mark in the margin, and you can add stops by hand whenever you want them at precise moments. Once you scroll into a run of stanzas, step through one stop at a time using Snap next on the top bar, a Stream Deck, or even the phone remote. While a run plays, the marker rides high so each stanza lands level with it, then glides back down after the last one.",
