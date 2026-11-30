@@ -191,7 +191,7 @@ PILLARS = [
              "Add a phonetic respelling once in the Pronunciations tab or from the right-click menu. It appears right beside the word in the script, either on its first appearance or every time it shows up. Cadence keeps your personal list ready for the names and industry terms that always trip people up.",
              '', 'live'),
             ('Per-presenter alignment', 'Custom alignment for a single presenter.',
-             'Align a selected passage differently without affecting the rest of the script.',
+             "Give each presenter their own alignment, size, and line spacing in Speaker Style. Dana's lines can sit centered and large while Marcus's stay left, and nobody else's change.",
              '', 'live'),
         ]),
 ]
