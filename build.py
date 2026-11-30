@@ -235,6 +235,7 @@ SHOTS = {
     "Master script": ("run-master.png", "A runlist of nine scripts in show order, each numbered, beside the Master script panel listing the nine picked and the Make master button."),
     "Phone remote": ("run-phone-remote.png", "The phone remote in a phone outline: Connected, the clock at 09:38, a large Pause button, the speed slider at 32, Rewind, Fast Forward, the bookmark jumps, and Screen stays on."),
     "NDI output": ("run-ndi.png", "Two NDI sources: the prompter feed as another NDI viewer shows it at 720/30p, and the timer source on a see-through checkerboard reading Welcome, 02:20, Next: Founder keynote."),
+    "Per-presenter alignment": ("read-speaker-alignment.png", "Two Speaker Style rows, Dana centered at 170 with 0.8 spacing and Marcus left at 145, above a prompter where Dana's lines sit centered in pink and Marcus's sit left in yellow."),
 }
 
 
