@@ -231,6 +231,7 @@ SHOTS = {
     "Runlists": ("run-runlist.png", "The Runlist drawer: four scripts in show order with Previous and Next, and Carry on into the next script and Stop in black between scripts both on."),
     "Bookmarks": ("run-bookmarks.png", "The bookmark list: seven numbered bookmarks with the paragraph each points to, and the keys to jump, rename, and close."),
     "Settings that travel": ("run-settings-travel.png", "Cadence Options with Save Options for Another Computer open: this Mac settings and User Defaults, Stream Deck layouts, the pronunciation list, and NDI and network choices, all ticked, and Export."),
+    "Cue to cue": ("run-cue-to-cue.png", "The Cue to cue window: Slide, Video, Cue, Custom, and Timer cues ticked and Audio not, with how many of each the script has, and 27 stops in this script."),
 }
 
 
@@ -246,7 +247,7 @@ def shot_media(title):
 BETA_NOTE = '<p class="note">Features marked <span class="badge">Beta</span> are built and tested, but they haven&rsquo;t been battle-tested by hand on a live show yet. They&rsquo;re included in the 0.2.2 beta.</p>'
 
 
-BETA_WITH_PICTURE = {"Snap to stanza", "Prepare tab", "Insert from another script", "More than one language", "Settings that travel"}   # Beta cards that show their picture anyway
+BETA_WITH_PICTURE = {"Snap to stanza", "Prepare tab", "Insert from another script", "More than one language", "Settings that travel", "Cue to cue"}   # Beta cards that show their picture anyway
 
 def feat_block(f):
     if isinstance(f, str):
