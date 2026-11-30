@@ -209,7 +209,7 @@ SHOTS = {
     "Snap to stanza": ("snap-marks.png", "A snapped hymn on the prompter: a START mark beside the first stanza, a smaller mark at the next stop and LAST beside the final stanza, with the reading marker at the left edge."),
     "Speaker Style": ("read-speaker-styles.png", "The Speaker Style tab: each style with a name, color, size, alignment, spacing, and snap, the collection they belong to, and a sample at each speaker's color."),
     "The reading marker": ("read-marker.png", "The Marker group of the Prompter tab: the marker shapes, its side, its color, its size, and the bookmark color."),
-    "Margins and alignment": ("read-margins-alignment.png", "The Prompter tab with the text size, line spacing, the Normal and Custom margins with left and right numbers, and the settings new scripts start with."),
+    "Margins and alignment": ("read-margins-alignment.png", "The Prompter tab's line spacing choices, 0.8 to 2, above its Margins fold: Normal or Custom, with the left and right numbers and Set Custom."),
     "Back up smoothly": ("read-backward.mp4", "The script scrolling forward, then backward, as the speed passes through zero."),
     "The live bar": ("show-live-bars.png", "The two bars, each in two rows: the top bar moves the prompter (Play, Speed, bookmarks, Q2Q, page jumps, Jump here, Snap, Zoom, Top, End); the bottom bar changes the script at your cursor (Add cue, Segment, the timer cues, bookmarks, Q2Q stops, Number Slides, Edit size, Search)."),
     "Edit on the fly": ("edit-held.png", "The operator window while the script plays and the editor is held: the strip above the script reads Editor held with a Resume following button, the prompter still leads, and the cursor sits in the line being changed."),
