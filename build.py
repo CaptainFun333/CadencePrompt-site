@@ -223,7 +223,7 @@ SHOTS = {
     "Pronunciation helper": ("read-pronunciations.png", "The Pronunciations tab."),
     "The cue sheet": ("time-cue-sheet.png", "The cue sheet on its live page for the crew: every cue as a row with its time, kind, name, and length, segments with the pace they need, and Copy, Print, and Plan and last run buttons."),
     "Print, PDF, and Word": ("prep-print.png", "Page one of a printed script: speaker names above their lines, cues in boxes in print-safe colors, and the date and page number in the margins."),
-    "Pull the script": ("time-pull-phone.png", "The pull page on a phone: the script now in the prompter with PDF, Word, and Text buttons, and sections for a runlist and a crew folder."),
+    "Pull the script": ("time-pull-framed.png", "The Pull the script page in a phone outline: the script now in the prompter, live as it stands, with PDF, Word, and Text buttons."),
     "Never lose the script": ("show-checklist.png", "The Before you go live checklist: Do Not Disturb, notification settings, AirDrop, and chat apps, each with a box to tick."),
     "Script tools": ("docs-before-after.png", "A script pasted in as it arrived, with speaker names and notes typed inline, next to the same passage after Prepare, with colored speakers and cues."),
     "Insert from another script": ("prep-insert-viewer.png", "The script on the left with an empty line ready, and beside it the original show script open read only, one line selected, with Find in this script and Send selection to Import &amp; Prep."),
