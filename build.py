@@ -220,7 +220,7 @@ SHOTS = {
     "Prepare tab": ("prep-prepare-window.png", "The Prepare tab on the same file: the six steps along the top (Set aside, Spacing, Readability, Speakers, Stage directions, Cues), what Clean up the spacing does and its choices, with Apply, Next, and Send on at the bottom."),
     "Bring in a new version": ("prep-new-version.png", "The Bring in a new version screen listing the client's changes, each marked Theirs or Same, with your script, the client's change, and the result side by side."),
     "Pictures in the script": ("prep-pictures.png", "A slide's picture on a line of its own in the script, with the words of the script above and below it."),
-    "Pronunciation helper": ("read-pronunciations.png", "The Pronunciations tab."),
+    "Pronunciation helper": ("read-pronunciations.png", "The Pronunciations tab: how a respelling is written, a box for the word and one for its respelling, and Save to my list, Insert first time, Insert every time, and Insert after selected word, with the respelling color."),
     "The cue sheet": ("time-cue-sheet.png", "The cue sheet on its live page for the crew: every cue as a row with its time, kind, name, and length, segments with the pace they need, and Copy, Print, and Plan and last run buttons."),
     "Print, PDF, and Word": ("prep-print.png", "Page one of a printed script: speaker names above their lines, cues in boxes in print-safe colors, and the date and page number in the margins."),
     "Pull the script": ("time-pull-framed.png", "The Pull the script page in a phone outline: the script now in the prompter, live as it stands, with PDF, Word, and Text buttons."),
