@@ -228,6 +228,7 @@ SHOTS = {
     "Script tools": ("docs-before-after.png", "A script pasted in as it arrived, with speaker names and notes typed inline, next to the same passage after Prepare, with colored speakers and cues."),
     "Insert from another script": ("prep-insert-viewer.png", "The script on the left with an empty line ready, and beside it the original show script open read only, one line selected, with Find in this script and Send selection to Import &amp; Prep."),
     "More than one language": ("prep-languages.png", "Import &amp; Prep with a Portuguese script, and the question it asks of a file with an English and a Portuguese section: Both: 2 scripts, English only, Português only, or Keep all as one script."),
+    "Runlists": ("run-runlist.png", "The Runlist drawer: four scripts in show order with Previous and Next, and Carry on into the next script and Stop in black between scripts both on."),
 }
 
 
