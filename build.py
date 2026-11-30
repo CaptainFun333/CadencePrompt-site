@@ -113,7 +113,7 @@ PILLARS = [
              'Drop a bookmark right at your cursor, jump cleanly between them, and view your full list at a glance.',
              '', 'live'),
             ('Settings that travel', 'Carry your setup to any machine.',
-             'Export Settings saves your entire configuration into a single file. Import Settings loads it straight onto another Mac or PC, so your backup machine or a second desk runs exactly the way you expect.',
+             "Save Options for Another Computer puts your settings, User Defaults, Stream Deck layouts, pronunciation list, and NDI and network choices into one file. Bring in Options from Another Computer loads it onto another Mac or PC, so your backup machine or a second desk runs exactly the way you expect. Scripts, the license, and PINs never travel with it.",
              '', 'beta'),
             ('Phone remote', 'Play, pause, and speed control from your phone.',
              "Turn on the phone remote, set a PIN, and scan the QR code. Play, pause, speed, rewind, fast forward, and bookmark jumps work right from your phone over the venue network, and your phone keeps its screen awake while you're running.",
