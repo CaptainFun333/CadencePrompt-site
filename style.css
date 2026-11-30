@@ -60,7 +60,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding-block:28px;color
 /* real screenshots */
 .shotfig{margin:0}.shotfig img,.shotfig video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#0b0d10}.shotfig a{display:block}
 .hero-shot{max-width:1100px;margin-inline:auto}
-.feat .shotfig img{width:auto;max-width:100%;max-height:420px;margin-inline:auto}        /* a tall panel keeps its shape and centers instead of filling the column and dwarfing the text */
+.feat .shotfig img{width:auto;max-width:100%;max-height:340px;margin-inline:auto}        /* a tall panel keeps its shape and centers instead of filling the column and dwarfing the text */
 
 /* list text sits on the content column, against the reading-line chevron; the bullets hang in the page gutter */
 main ul:not(.pains){padding-left:0;margin-left:0;list-style-position:outside}
