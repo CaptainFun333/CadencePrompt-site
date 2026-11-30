@@ -227,6 +227,7 @@ SHOTS = {
     "Never lose the script": ("show-checklist.png", "The Before you go live checklist: Do Not Disturb, notification settings, AirDrop, and chat apps, each with a box to tick."),
     "Script tools": ("docs-before-after.png", "A script pasted in as it arrived, with speaker names and notes typed inline, next to the same passage after Prepare, with colored speakers and cues."),
     "Insert from another script": ("prep-insert-viewer.png", "The script on the left with an empty line ready, and beside it the original show script open read only, one line selected, with Find in this script and Send selection to Import &amp; Prep."),
+    "More than one language": ("prep-languages.png", "Import &amp; Prep with a Portuguese script, and the question it asks of a file with an English and a Portuguese section: Both: 2 scripts, English only, Português only, or Keep all as one script."),
 }
 
 
@@ -242,7 +243,7 @@ def shot_media(title):
 BETA_NOTE = '<p class="note">Features marked <span class="badge">Beta</span> are built and tested, but they haven&rsquo;t been battle-tested by hand on a live show yet. They&rsquo;re included in the 0.2.2 beta.</p>'
 
 
-BETA_WITH_PICTURE = {"Snap to stanza", "Prepare tab", "Insert from another script"}   # Beta cards that show their picture anyway
+BETA_WITH_PICTURE = {"Snap to stanza", "Prepare tab", "Insert from another script", "More than one language"}   # Beta cards that show their picture anyway
 
 def feat_block(f):
     if isinstance(f, str):
