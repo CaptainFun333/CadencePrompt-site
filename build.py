@@ -67,13 +67,13 @@ PILLARS = [
              "Prepare lives in its own tab right beside your script. Walk through each of the six clean-up steps: Set aside, Spacing, Readability, Speakers, Stage directions, and Cues. Apply the sure findings to every file at once or step through them individually. Anything Cadence isn't sure about goes to a short review list instead of changing behind your back. Send files into your script one at a time or all at once, in order. Client profiles remember your preferences for each recurring client, and one undo rolls the entire pass back.",
              '', 'beta'),
             ('Bring in a new version', 'The late rewrite stops costing a full re-format.',
-             "Let the client keep editing their own document. When the new draft lands, it opens in its own tab. Cadence shows you exactly what they changed, what you changed, and where you both edited the same line. Your prep work survives, nothing gets applied silently, and Versions keeps every draft on file so you can roll back anytime.",
+             "Let the client keep editing their own document. When the new draft lands, it opens in its own tab. Cadence shows you exactly what they changed, what you changed, and where you both edited the same line. Your prep work survives, nothing gets applied silently, and Versions keeps every draft on file so you can roll back anytime. Lines you've already made into cues aren't offered to you again, and one you rewrote arrives unticked.",
              '', 'live'),
             ('Pictures in the script', 'See every slide right beside its cue.',
              "Drop any image inline or onto its own line, and it scrolls smoothly alongside the words. Pull slide thumbnails from a folder, or import a PowerPoint or Keynote deck__BETA__ to attach each slide image straight to its matching Slide cue. A slide range cue covers slides without spoken script, and bringing in a new version of the deck matches slides one by one. You, the presenter, and the crew always know what's on screen, and every picture carries cleanly through to Word and PDF exports.",
              '', 'live'),
             ('More than one language', 'One script per language, one click to choose.',
-             "Clients send multilingual scripts three ways: a Word table with one column per language, one section per language in a single file, or a separate file for each. Cadence detects the languages, asks which one to import (or builds a script for each), and flags anything it left out, like footnotes or mixed-language lines. Slide images sitting in a column beside the text can become Slide-cue pictures automatically.",
+             "Clients send multilingual scripts three ways: a Word table with one column per language, one section per language in a single file, or a separate file for each. Cadence detects the languages, asks which one to import (or builds a script for each), and flags anything it left out, like footnotes or mixed-language lines. Slide images sitting in a column beside the text can become Slide-cue pictures automatically. Typing accents is quick, too: hold Option (Alt on a PC) and press the letter, or pick accented letters, marks, and simple emoji from the Special characters window.",
              '', 'beta'),
             ('Master script', 'Multiple scripts, one master document.',
              "Stitch every script for an event into a single document, complete with a segment cue and a named bookmark for each. Number them in your runlist, or let the crew tap the rows they need on the pull page to download one combined PDF, Word, or plain text master.",
@@ -94,6 +94,9 @@ PILLARS = [
             ('Stream Deck', 'Hands-on control, built right in.',
              "Build and edit your rig right inside Cadence: keys, pages, and dials, with every available action listed beside your deck. You'll want a Stream Deck + or + XL for the dials, which put speed, text size, and bookmarks right under your fingers, though any model works for keys. Keys are color-framed by category, and the Plus XL comes with a one-page starter layout ready to go. Rearrange it however you like: the pictures show a Stream Deck + and a + XL set up the way I run them. If you're ever traveling light, nearly every key has a shortcut, a menu row, or an on-screen button that does the same thing.",
              'A Stream Deck + beside a Stream Deck + XL, both set up for Cadence.', 'live'),
+            ('Hand controllers', 'Bring the controller you already know.',
+             "Plug in a Telescript hand controller and Cadence reads it directly. The buttons start out close to what you're used to, and each one has a menu, so you can make the layout yours. The scroll wheel sets the speed: the middle is stopped, up runs forward, and down runs backward. Cadence ignores the wheel until it has been to the middle, and unplugging the controller pauses the show. A ShuttleXpress is read directly too, with its own button menus.",
+             '', 'beta'),
             ('Edit on the fly', 'There is no edit mode.',
              "Click anywhere and start typing, even while the script is actively scrolling. Edit below the reading line and the prompter won't jump an inch. The presenter simply sees the updated words when they get there. Hit Jump here on the top bar to snap the prompter straight to your cursor and show the presenter an exact spot.",
              'The editor with a new edit in it and the Editor \u00b7 held strip showing the Resume following button.', 'live'),
@@ -122,11 +125,14 @@ PILLARS = [
              'Q2Q hops to the previous or next cue of the types you pick (starting with slides and videos), letting you fly through technical rehearsals without endless scrolling.',
              '', 'beta'),
             ('NDI output', 'Send your prompter and timer as NDI sources.',
-             "Put the live prompter feed and the speaker timer onto the network as NDI sources for switchers, multiviewers, or streams. Choose a transparent or chroma-key green background, toggle Timer on NDI right from the Timer drawer, and run Check this machine before showtime to make sure your computer handles the load. Mac first. Windows hasn't been tested yet.",
+             "Put the live prompter feed and the speaker timer onto the network as NDI sources for switchers, multiviewers, or streams. Both pictures also come in a 4:3 size, 1024 × 768. Choose a transparent or chroma-key green background, toggle Timer on NDI right from the Timer drawer, and run Check this machine before showtime to make sure your computer handles the load. Mac first. Windows hasn't been tested yet.",
              '', 'beta'),
             ('Never lose the script', 'A crash won\'t cost you the show.',
              "Cadence autosaves continuously to a recovery file as you type, maintains a dedicated Backups folder, and preserves every version you import. Before doors open, the checklist walks you through Do Not Disturb, notifications, and power settings. Even save and close prompts use Cadence's own dialog box, so a hidden system pop-up can never freeze behind the prompter.",
              '', 'live'),
+            ('Backup computer', 'Keep your backup machine current.',
+             "Let a second computer pull files from the show machine over the local network. On the backup, choose Pull from another computer, enter the address and Edit PIN, and take the script as it stands, the open runlist with its scripts, or anything in the Show Files folder. Nothing is overwritten without asking. The switch is off every time you open Cadence and never works over the internet. Files travel unencrypted, so use it on a network you trust.",
+             '', 'beta'),
         ]),
     dict(
         slug='time-and-cues', name='Time, Cues, and Collaboration', audiences='Crew · Presenter',
@@ -165,6 +171,9 @@ PILLARS = [
             ('Print, PDF, and Word', 'Clean hard copies in a few clicks.',
              'For anyone in the room who still trusts paper, print the script or export it as a PDF, a Word document, or plain text. Everything lands at a comfortable reading size in print-safe colors, with speaker names and page numbers in place. You can even export a whole runlist as one combined PDF.',
              '', 'live'),
+            ('Slides beside the script', 'Every slide next to its words.',
+             "Choose Slides beside script in the Print window and each slide cue gets its own row: the slide's picture and number on the left, the words that go with it on the right. Print it, save it as a PDF, or export it to Word.",
+             '', 'beta'),
         ]),
     dict(
         slug='a-better-read', name='A better read', audiences='Presenter',
@@ -200,6 +209,9 @@ PILLARS = [
 # Real screenshots, by feature title: (file in assets/shots, alt text). A feature with no entry keeps its placeholder.
 # All were captured from the app with a fictional sample script; see docs/screenshots in the Cadence repo.
 SHOTS = {
+    "Hand controllers": ("run-hand-controllers.png", "What the controls do on a Telescript hand controller: a menu for each button, among them play and pause on green, the previous and next bookmark, the previous and next script, and invert all, with the wheel's top speed and direction below."),
+    "Backup computer": ("run-backup-pull.png", "The backup computer's window, connected to the main Mac: the script open there now with Pull and open, and the scripts and runlist in its show files folder, each with Pull."),
+    "Slides beside the script": ("time-slides-beside.png", "A printed page in two columns: each slide's picture and number on the left, its part of the script with its cues on the right."),
     "Speaker timer": ("time-speaker-timer.png", "Two screens side by side. What the speaker sees: the prompter text with the clock and a small green estimate, 19 seconds under. What the crew sees: the speaker timer page with the estimate under time, Coming up with the time to each cue, the time remaining as a large clock, and the next segment."),
     "Coming up": ("time-coming-up.png", "Coming up in the operator window: audio, video, and general cues, then the CEO keynote timer set and its slides, each with its kind, name, and the time until it."),
     "Timer cues in the script": ("time-timer-cues.png", "The live bar indicator reading Armed in green, and the same indicator reading OFF in red when the cues are disarmed."),
@@ -249,10 +261,10 @@ def shot_media(title):
     return f'<figure class="shotfig"><a href="assets/shots/{src}"><img src="assets/shots/{src}" alt="{alt}" loading="lazy"></a></figure>'
 
 
-BETA_NOTE = '<p class="note">Features marked <span class="badge">Beta</span> are built and tested, but they haven&rsquo;t been battle-tested by hand on a live show yet. They&rsquo;re included in the 0.2.2 beta.</p>'
+BETA_NOTE = '<p class="note">Features marked <span class="badge">Beta</span> are built and tested, but they haven&rsquo;t been battle-tested by hand on a live show yet. They&rsquo;re included in the current beta.</p>'
 
 
-BETA_WITH_PICTURE = {"Snap to stanza", "Prepare tab", "Insert from another script", "More than one language", "Settings that travel", "Cue to cue", "Master script", "Phone remote", "NDI output", "Clock colors"}   # Beta cards that show their picture anyway
+BETA_WITH_PICTURE = {"Hand controllers", "Backup computer", "Slides beside the script", "Snap to stanza", "Prepare tab", "Insert from another script", "More than one language", "Settings that travel", "Cue to cue", "Master script", "Phone remote", "NDI output", "Clock colors"}   # Beta cards that show their picture anyway
 
 def feat_block(f):
     if isinstance(f, str):
@@ -328,6 +340,18 @@ P["help.html"] = ("Help | Cadence Prompt", "Read the Cadence Prompt manual and f
     '<section class="wrap"><p class="note">The manual tracks the newest beta build, so a few pages cover features still marked Beta on the feature pages. NDI support is Mac first.</p></section>')
 P["changelog.html"] = ("Changelog | Cadence Prompt", "What changed in each version.",
     hero("Changelog", "Every release, in plain language.", False) + '<section class="wrap prose">'
+    '<h2>Next release</h2><ul>'
+    '<li>Telescript hand controller (Beta): read directly, with a menu for each button and the scroll wheel setting the speed. It sits under Other devices with the ShuttleXpress, which now also shows on a PC.</li>'
+    '<li>Backup computer (Beta): a second computer can pull the current script, the open runlist, or anything in the Show Files folder over the local network, behind the Edit PIN.</li>'
+    '<li>Slides beside script (Beta): a Print layout with slides on the left and their words on the right, for paper, PDF, and Word.</li>'
+    '<li>Special characters (Beta): hold Option, or Alt on a PC, and press a letter for its accented forms, or open the Special characters window for accents, marks, and simple emoji.</li>'
+    '<li>Cues (Beta): one switch for whether cues show on the prompter, with Show or Hide for each segment. A click now selects a cue, a double-click edits it, and copy and cut keep its color and picture.</li>'
+    '<li>Bring in a new version: every import keeps its first version, lines you already made into cues are not offered again, and a rewritten one arrives unticked.</li>'
+    '<li>The top and bottom bars are more compact, Displays sits under the display modes, and the speaker timer page shows more lines of Coming up.</li>'
+    '<li>A new script opens with the prompter clock off, and adding a timer cue asks whether to turn it on.</li>'
+    '<li>NDI pictures also come in 1024 × 768 (4:3).</li>'
+    '<li>Fixes: a two-language Word table no longer reads as the same language twice; a click in the preview no longer splits a word; a cue followed by spoken words no longer shrinks the whole line; fast turns of the bookmark and cue-to-cue dials are no longer dropped; and the operator window can no longer shift up and hide its top bar.</li>'
+    '</ul>'
     '<h2>0.3.0 · November 28, 2026</h2><ul>'
     '<li>Prepare as one tab (Beta): Clean-up works on the open script and on the files waiting in Import &amp; Prep from one tab. Each card has one status line and Scan again, long lists show the rows that need a decision first, and Apply the sure ones can run on every file at once.</li>'
     '<li>Tools as tabs: Clean-up, Speaker Style, Pronunciations, New version, the cue sheet, and the Stream Deck layout open as tabs beside Script, in the Extended window and the Mirrored Edit view. Play brings Script forward.</li>'
