@@ -143,7 +143,7 @@ PILLARS = [
         feats=[
             'Time',
             ('Speaker timer', 'A clock the presenter can trust.',
-             "The time remaining, the segment name, and a live pace estimate that says plainly whether they're running over or under. The presenter never has to do mental math on stage.",
+             "The time remaining, the segment name, and a live pace estimate that says plainly whether they're running over or under. The presenter never has to do mental math on stage. Need the time of day instead? Put it on the presenter's clock, with or without seconds, while the timer keeps running underneath.",
              'The speaker timer page: Time remaining as the large clock on the right half; real time, the estimate (for example -0:12), Coming up and pace on the left.', 'live'),
             ('Timer cues in the script', 'Timer events fire right from the text.',
              "Set, start, and finish cues live directly inside the script. An indicator above the editor shows how many cues are armed and turns red if they're off. Pressing Play arms them automatically, so scrolling past a Start cue kicks off the clock by itself. Pressing Pause disarms them and stops the clock. If a segment wraps with time to spare, the clock stops and turns green.",
@@ -169,7 +169,7 @@ PILLARS = [
              "When sharing is on, the crew page's Pages menu opens Pull the script, protected by an Edit PIN. Crew members download the current script as a PDF, Word, or text file right onto their own phone or laptop. Nobody has to tap you on the shoulder mid-show for the latest file.",
              '', 'live'),
             ('Print, PDF, and Word', 'Clean hard copies in a few clicks.',
-             'For anyone in the room who still trusts paper, print the script or export it as a PDF, a Word document, or plain text. Everything lands at a comfortable reading size in print-safe colors, with speaker names and page numbers in place. You can even export a whole runlist as one combined PDF.',
+             'For anyone in the room who still trusts paper, print the script or export it as a PDF, a Word document, or plain text. Everything lands at a comfortable reading size in print-safe colors, with speaker names and page numbers in place. You can even export a whole runlist as one combined PDF. Handing off to a computer that still runs TeleScript? Save a copy for TeleScript__BETA__ as Rich Text, with your speaker colors and cues.',
              '', 'live'),
             ('Slides beside the script', 'Every slide next to its words.',
              "Choose Slides beside script in the Print window and each slide cue gets its own row: the slide's picture and number on the left, the words that go with it on the right. Print it, save it as a PDF, or export it to Word.",
@@ -341,6 +341,8 @@ P["help.html"] = ("Help | Cadence Prompt", "Read the Cadence Prompt manual and f
 P["changelog.html"] = ("Changelog | Cadence Prompt", "What changed in each version.",
     hero("Changelog", "Every release, in plain language.", False) + '<section class="wrap prose">'
     '<h2>Next release</h2><ul>'
+    '<li>Time of day on the presenter\u2019s clock, with or without seconds, switched from the Timer tab, the keyboard or a Stream Deck key.</li>'
+    '<li>Save a copy for TeleScript (Beta): the open script as Rich Text, with speaker names, colors, cues and bookmarks.</li>'
     '<li>Telescript hand controller (Beta): read directly, with a menu for each button and the scroll wheel setting the speed. It sits under Other devices with the ShuttleXpress, which now also shows on a PC.</li>'
     '<li>Backup computer (Beta): a second computer can pull the current script, the open runlist, or anything in the Show Files folder over the local network, behind the Edit PIN.</li>'
     '<li>Slides beside script (Beta): a Print layout with slides on the left and their words on the right, for paper, PDF, and Word.</li>'
