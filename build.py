@@ -163,7 +163,7 @@ PILLARS = [
              '', 'live'),
             'Collaboration',
             ('Share the show', 'Put the clock, cues, and script on any screen.',
-             "Flip sharing on to open the speaker timer, the cue sheet, and the live script__BETA__ in any browser, with no extra cables or software. Crew on the venue network can follow the script in its actual colors as it tracks the reading line, adjust their own text size, and use an Edit PIN to tap a line or highlight words and send suggestions straight to your Prepare tab. Need to loop in someone off-site? Even if they're not in the building, or even in the country, Cadence can share a link that works right over the internet. When the session wraps, Sign everyone out in the Collaboration drawer clears every crew login at once.",
+             "Flip sharing on to open the Crew Pages (the speaker timer, the cue sheet, and the live script__BETA__) in any browser, with no extra cables or software. Crew on the venue network can follow the script in its actual colors as it tracks the reading line, adjust their own text size, and use an Edit PIN to tap a line or highlight words and send suggestions straight to your Prepare tab. Need to loop in someone off-site? Even if they're not in the building, or even in the country, Cadence can share a link that works right over the internet. When the session wraps, Sign everyone out in the Collaboration drawer clears every crew login at once.",
              'The Share on the network switch with the listed addresses and viewer count, next to the timer page open in a browser window.', 'live'),
             ('Pull the script', 'The crew grabs the latest draft without asking.',
              "When sharing is on, the crew page's Pages menu opens Pull the script, protected by an Edit PIN. Crew members download the current script as a PDF, Word, or text file right onto their own phone or laptop. Nobody has to tap you on the shoulder mid-show for the latest file.",
@@ -215,7 +215,7 @@ SHOTS = {
     "Speaker timer": ("time-speaker-timer.png", "Two screens side by side. What the speaker sees: the prompter text with the clock and a small green estimate, 19 seconds under. What the crew sees: the speaker timer page with the estimate under time, Coming up with the time to each cue, the time remaining as a large clock, and the next segment."),
     "Coming up": ("time-coming-up.png", "Coming up in the operator window: audio, video, and general cues, then the CEO keynote timer set and its slides, each with its kind, name, and the time until it."),
     "Timer cues in the script": ("time-timer-cues.png", "The live bar indicator reading Armed in green, and the same indicator reading OFF in red when the cues are disarmed."),
-    "Share the show": ("time-share.png", "The Collaboration drawer with Sharing on the local network and the View and Edit PINs, next to the speaker timer page it shares."),
+    "Share the show": ("time-share.png", "The Collaboration drawer with Sharing on the local network and the View and Edit PINs, next to the Crew Pages it shares."),
     "Cue colors": ("time-cue-colors.png", "The script editor with a bookmark mark and general, audio, slide, and video cues each in its own color, above a timer cue and the first lines of the script."),
     "Stream Deck": ("run-stream-deck.png", "The Stream Deck + beside the Stream Deck + XL, both running Cadence: color-framed keys by category, a touch strip with live readouts for bookmark, timer cues, text size, and speed, and dials underneath. The + XL shows 36 keys and six dials."),
     "Snap to stanza": ("snap-marks.png", "A snapped hymn on the prompter: a START mark beside the first stanza, a smaller mark at the next stop and LAST beside the final stanza, with the reading marker at the left edge."),
@@ -340,6 +340,14 @@ P["help.html"] = ("Help | Cadence Prompt", "Read the Cadence Prompt manual and f
     '<section class="wrap"><p class="note">The manual tracks the newest beta build, so a few pages cover features still marked Beta on the feature pages. NDI support is Mac first.</p></section>')
 P["changelog.html"] = ("Changelog | Cadence Prompt", "What changed in each version.",
     hero("Changelog", "Every release, in plain language.", False) + '<section class="wrap prose">'
+    '<h2>Next release</h2><ul>'
+    '<li>Print, Word or PDF: File has one line for the window that prints and saves a PDF or a Word file, with Cancel apart and Print last. Layout reads Slides in script or Slides beside script, and Bookmarks can be left in, left in with the name, or left out. Save as Plain Text and the two Copy lines stay in File.</li>'
+    '<li>Crew Pages: the pages you share with the crew have a name of their own, with a Preview Crew Pages button. Share Show Files folder and Sharing at launch (Manual or Automatic) say what they do in fewer words.</li>'
+    '<li>Coming up and the cue sheet list a slide, video, audio or cue that has no description, with its number and, in grey, the first words after it.</li>'
+    '<li>Import &amp; Prep: the file name has its own line, the toolbar is one tidy row, the files stay when you switch between Extended and Mirrored, a first press of Apply sure ones does the whole job, and Add to runlist makes a runlist when none is open.</li>'
+    '<li>Find and Replace has a Find / Replace switch and the close cross in its top corner. The Stream Deck keys for Clear FMT, Clean-up, Chars, Emoji, Replace and Stop here have their own pictures.</li>'
+    '<li>The controls that edit the live script grey out while a tool tab is forward, and a press brings the Script tab forward. The Prompt view hides the tab bar.</li>'
+    '</ul>'
     '<h2>0.4.0 · December 8, 2026</h2><ul>'
     '<li>Time of day on the presenter\u2019s clock, with or without seconds, switched from the Timer tab, the keyboard or a Stream Deck key.</li>'
     '<li>Save a copy for TeleScript (Beta): the open script as Rich Text, with speaker names, colors, cues and bookmarks.</li>'
